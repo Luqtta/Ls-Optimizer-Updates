@@ -4,7 +4,7 @@
 
 Software de performance para jogadores competitivos no Windows. Centraliza otimização de sistema, controle de processos, limpeza de memória e diagnóstico de hardware em uma interface profissional.
 
-**[ls-optimizer-web.vercel.app](https://lsoptimizer.com)**
+**[Site](https://lsoptimizer.com)**
 
 ---
 
