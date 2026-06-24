@@ -1,6 +1,6 @@
 # LS Optimizer
 
-![Versão](https://img.shields.io/badge/versão-1.0.0--beta-blue) ![Plataforma](https://img.shields.io/badge/plataforma-Windows%2010%2B-0078d4) ![Status](https://img.shields.io/badge/status-beta-orange)
+![Versão](https://img.shields.io/badge/versão-2.0.0--) ![Plataforma](https://img.shields.io/badge/plataforma-Windows%2010%2B-0078d4) ![Status](https://img.shields.io/badge/status-beta-orange)
 
 Software de performance para jogadores competitivos no Windows. Centraliza otimização de sistema, controle de processos, limpeza de memória e diagnóstico de hardware em uma interface profissional.
 
